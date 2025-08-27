@@ -5,6 +5,7 @@
 It features a sleek, responsive design with **real-time conversion logic**, **scroll animations**, and a **feature-rich interface** for quick & easy currency exchange.  
 
 ---
+```
 
 ## 📁 Project Structure  
 CurrencyX/
@@ -20,7 +21,7 @@ CurrencyX/
 │ └── mockup.png.png # App mockup image
 └── README.md # Project documentation
 
-
+```
 ---
 
 ## 🏗 Features  
